@@ -1,0 +1,21 @@
+<p style="text-align: justify;">A tidy kitchen starts with a simple waste routine. A suitable kitchen tidy bin gives food scraps and everyday rubbish a convenient place, while the right kitchen bin bags make collection easier. For Australian households managing food waste more thoughtfully, Biotuff offers kitchen caddies, compost bins and compostable liners in different sizes.</p>
+<p style="text-align: justify;">Whether you cook for one or prepare meals for a family, the right setup can keep your kitchen organised. Consider your available space, how much food waste you produce and how often you empty the bin.</p>
+<p style="text-align: justify;"><strong>Choose a Kitchen Tidy Bin That Fits Your Routine</strong></p>
+<p style="text-align: justify;">Before buying, check the bin&rsquo;s capacity and where you plan to keep it. A compact caddy may suit a smaller kitchen or daily food-scrap collection. A larger option may work better for households that prepare meals often.</p>
+<p style="text-align: justify;">Biotuff&rsquo;s kitchen range includes 8L and 10L caddies, including an 8L option with a charcoal filter. The 10L caddy helps collect and carry food scraps to a home compost area or council green bin. Check product details to choose the capacity and features that suit your needs.</p>
+<p style="text-align: justify;"><strong>Find the Right Kitchen Bin Bags and Liners</strong></p>
+<p style="text-align: justify;">A correctly sized liner makes it easier to remove scraps and keep the caddy clean. Biotuff offers 8L and 12L kitchen tidy liners, including options with handles.</p>
+<p style="text-align: justify;"><strong>What to Check Before Buying Kitchen Bin Bags</strong></p>
+<ul style="text-align: justify;">
+<li>Size and fit: Match the liner to your caddy to reduce slipping and overhang.</li>
+<li>Intended use: Choose a product suitable for the waste you plan to collect.</li>
+<li>Disposal instructions: Check product certification and your local council&rsquo;s collection rules.</li>
+</ul>
+<p style="text-align: justify;"><strong>Make Waste Separation Easier at Home</strong></p>
+<p style="text-align: justify;">A simple routine helps everyone separate food scraps from general rubbish. Keep the caddy in a convenient place, explain what belongs inside and empty it regularly. Avoid placing unsuitable packaging or general rubbish in the food-scrap container.</p>
+<p style="text-align: justify;">If you use a compost bin, check which materials your system accepts. Biotuff products are certified compostable to Australian standards AS4736 for industrial composting facilities and AS5810 for home composting. Certification does not guarantee acceptance by every council or facility, so follow local guidelines and product instructions. This matters when planning a <strong><a title="compost bin composting" href="https://biotuff.com.au/collections/bins" target="_blank">compost bin composting</a></strong> setup for your home.</p>
+<p style="text-align: justify;"><strong>Shop Kitchen Waste Solutions at Biotuff</strong></p>
+<p style="text-align: justify;">Explore Biotuff&rsquo;s kitchen caddies, liners and composting products online. Compare sizes and product details before ordering to ensure your selection suits your kitchen and waste routine.</p>
+<p style="text-align: justify;">Retail customers receive <strong>free Australian shipping on orders over $120</strong>. This offer applies to retail orders only, not wholesale orders.</p>
+<p style="text-align: justify;"><strong>Final Thought:</strong></p>
+<p style="text-align: justify;">Choosing the right <strong><a title="kitchen tidy bin" href="https://biotuff.com.au/collections/kitchen-bin-liners" target="_blank">kitchen tidy bin</a></strong> and matching liners can make everyday <strong><a title="waste separation" href="https://biotuff.com.au/collections/source-separation-bins" target="_blank">waste separation</a></strong> easier and keep food scraps organised. Start by considering your household&rsquo;s waste habits, available kitchen space and the size of liner your caddy needs. Check compostability certifications, product instructions and local council disposal rules before use. These small choices can help create a cleaner, more practical routine. Visit <a href="https://biotuff.com.au/">Biotuff</a> to browse kitchen waste solutions for your home.</p>
